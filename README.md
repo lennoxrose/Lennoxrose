@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://count.getloli.com/get/@zykjofficial?theme=moebooru"/>
+<img src="https://count.getloli.com/get/@lennoxrose?theme=moebooru"/>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Yo im, Lennox"></picture>
 
