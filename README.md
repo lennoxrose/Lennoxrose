@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://count.getloli.com/get/@zykjofficial?theme=moebooru"/>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Yo im, Lennox"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
